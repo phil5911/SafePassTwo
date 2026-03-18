@@ -1,0 +1,31 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "3001:3000" # accès depuis l'hôte (optionnel pour dev)
+    env_file:
+      - ./backend/.env
+    volumes:
+      - safepasstwo_safepass_db:/app/data
+    restart: unless-stopped
+    networks:
+      - appnet
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"
+    environment:
+      - REACT_APP_BACKEND_URL=http://backend:3000 # port interne du container backend
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - appnet
+
+volumes:
+  safepasstwo_safepass_db:
+
+networks:
+  appnet:
+

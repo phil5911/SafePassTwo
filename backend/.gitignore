@@ -1,0 +1,32 @@
+# =========================
+# SERVER
+# =========================
+
+PORT=3000
+NODE_ENV=development
+
+# =========================
+# DATABASE
+# =========================
+
+DB_PATH=./safepass.db
+
+# =========================
+# AUTHENTICATION (JWT)
+# =========================
+
+JWT_SECRET=4c5f1a2b9e6d7c8f3a0b4e1d9c7f6a5b
+JWT_EXPIRES_IN=24h
+
+# =========================
+# SECURITY
+# =========================
+
+# longueur salt pour dérivation
+SALT_LENGTH=16
+
+# =========================
+# FRONTEND URL
+# =========================
+
+FRONTEND_URL=http://localhost:3000
