@@ -1,0 +1,5 @@
+Catégorie,Nom du site / Service,Nom d’utilisateur / Email,Mot de passe,Tags,Champs personnalisés,Notes,Lien
+Google / Services Google,Gmail,prenom.nom@gmail.com,********,"personnel, 2FA","Téléphone récupération, Code secours 2FA, Questions sécurité",Compte personnel,https://mail.google.com
+Développement / GitHub,GitHub,monpseudo,********,"travail, 2FA, projet open source","Token API, SSH Key, 2FA backup code, Organisation / Projet",Compte dev principal,https://github.com
+Commerce / Sites marchands,Amazon,monemail@exemple.com,********,"shopping, fidelité, abonnement","Carte fidélité, Adresse de livraison, Moyen de paiement associé",Historique achats importants,https://www.amazon.fr
+Commerce / Sites marchands,Fnac,monemail@exemple.com,********,shopping,"Carte fidélité, Adresse de livraison",Abonnement premium Fnac+,https://www.fnac.com

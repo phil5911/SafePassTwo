@@ -1,0 +1,1661 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "name": "Commerce ",
+      "id": "6ee1f2b4-9e32-4316-8191-b41201002106"
+    },
+    {
+      "name": "Commerce / Sites marchands",
+      "id": "4a5bf5e3-817c-437e-b425-b41201002106"
+    },
+    {
+      "name": "DÃ©veloppement ",
+      "id": "c2ffc0bc-ab01-447a-8c87-b41201002106"
+    },
+    {
+      "name": "DÃ©veloppement / GitHub",
+      "id": "a2529477-7d15-48e5-a786-b41201002106"
+    },
+    {
+      "name": "Google ",
+      "id": "722107bd-e7c2-4660-95d4-b41201002106"
+    },
+    {
+      "name": "Google / Services Google",
+      "id": "b869eff8-ed76-4884-845f-b41201002106"
+    },
+    {
+      "name": "SafePassTwo",
+      "id": "799c07ff-9c8b-43bf-a6de-b41300e12b8d"
+    },
+    {
+      "name": "SafePassTwo",
+      "id": "6dda6442-28ba-4f00-b456-b41300e59b58"
+    }
+  ],
+  "items": [
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.363Z",
+      "creationDate": "2026-03-20T13:55:58.363Z",
+      "id": "5f24d1a2-adad-493c-b3e1-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "AG2R LA MONDIALE",
+      "notes": "Compte personnel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://espace-client.ag2r.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "prenom.nom@ag2r.fr",
+        "password": "kRJm6*L321%0wg7$Fhud",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.363Z",
+      "creationDate": "2026-03-20T13:55:58.363Z",
+      "id": "d2f88a57-1911-44b7-b73e-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ALWAYSDATA",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.alwaysdata.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "user@alwaysdata.com",
+        "password": "3KOR^oiYFLGPahHgOhlo",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-19T18:18:04.053Z",
+      "creationDate": "2026-03-19T15:32:32.213Z",
+      "id": "50653519-5ceb-4b04-be2e-b41201002103",
+      "folderId": "4a5bf5e3-817c-437e-b425-b41201002106",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Amazon",
+      "notes": "Historique achats importants | Carte fidÃ©litÃ©, Adresse de livraison, Moyen de paiement associÃ©",
+      "favorite": true,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.amazon.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "monemail@exemple.com",
+        "password": "Lu!3dTdd%w5bP!ED",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:39:49.152Z",
+      "creationDate": "2026-03-20T13:39:49.152Z",
+      "id": "166b09f6-053b-45c8-9ae9-b41300e12b8c",
+      "folderId": "799c07ff-9c8b-43bf-a6de-b41300e12b8d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "AMELI",
+      "notes": "Compte AMELI",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://assure.ameli.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "prenom.nom@assurance.fr",
+        "password": "QeZA0%^BTgf0uMCkn@#R",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.363Z",
+      "creationDate": "2026-03-20T13:55:58.363Z",
+      "id": "b9db0a55-1d8b-4fb7-9c47-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ANTS",
+      "notes": "Compte officiel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ants.gouv.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "QNnso6t&cZtKNP#yare%",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "00024066-b45f-4d79-b383-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ARIANE",
+      "notes": "Compte officiel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ariane.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "3m-zj_s*^hbCXPC4mAU7",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "31dbbe5c-17ae-4ef6-af00-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ASSUARACE LA RETRAITE",
+      "notes": "Compte retraite",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://retraite.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "D6XNBBQnuhiora&h-1qL",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "ed346ec2-1ed9-4f13-9e4f-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "BITWARDEN",
+      "notes": "Compte coffre principal",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://bitwarden.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "J1KC*mmx3E+O9ZnGA8$x",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "7f9c824f-0e90-4995-aaf2-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "CAF",
+      "notes": "Compte prestations sociales",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.caf.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "bsNeI7NS&OJc-lcJU=uA",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "158ffe9e-f68d-4c23-bfba-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "CBL",
+      "notes": "Compte perso",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://cbl.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "W3p+^KS#r$0j$UWaOsS#",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "2cd8380c-59aa-4491-beb3-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "COMPTE XIAOMI",
+      "notes": "Compte smartphone",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://account.xiaomi.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "eMERs0Y*q!h2T7GybaGr",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "f34ab2bb-d992-449b-be8f-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "DELCAMPE",
+      "notes": "Compte collection",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.delcampe.net"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "2Qxj7=nAZy-&5qygJDe_",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "1fbbc455-6abc-4283-9c4d-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "DISCORD",
+      "notes": "Compte messagerie",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://discord.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "l#Txpq-jIxzb6pmqXDQ*",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "b256f9b8-1c63-44b2-87c8-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "DMP",
+      "notes": "Compte santÃ©",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://dmp.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "CR%h$$)tS#q(6%Z7&eg5",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "52773da0-ee57-4895-a6c7-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "DOCKER",
+      "notes": "Compte dev ops",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hub.docker.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "iu#lRW7G#lkX!P0)jTw5",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "a8fdb632-e922-4c9b-a543-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "DOCTOLIB",
+      "notes": "Compte mÃ©dical",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.doctolib.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "@9OF-93E-4CLNR9Uvnbg",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "1df24a79-8f37-4275-9609-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ELASTIC - KIBANA",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://elastic.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "oFoKATXNARB68Fzmpdo(",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:39:49.153Z",
+      "creationDate": "2026-03-20T13:39:49.153Z",
+      "id": "97a6e346-e689-4a4f-bece-b41300e12b8c",
+      "folderId": "799c07ff-9c8b-43bf-a6de-b41300e12b8d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ESPACE SANTE",
+      "notes": "Compte ESPACE SANTE",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "h%+@G-AGet2xdVB4h@G^",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-19T18:18:13.876Z",
+      "creationDate": "2026-03-19T15:32:32.213Z",
+      "id": "59c614ca-77f1-435d-b4b3-b41201002103",
+      "folderId": "4a5bf5e3-817c-437e-b425-b41201002106",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Fnac",
+      "notes": "Abonnement premium Fnac+ | Carte fidÃ©litÃ©, Adresse de livraison",
+      "favorite": true,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.fnac.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "monemail@exemple.com",
+        "password": "!Ju-u!N5Lw43uFTh",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "e19dfee6-98ba-4573-8674-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "FORTUNEO",
+      "notes": "Compte banque",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.fortuneo.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "Z2LYVV2Um%NDv1)Ij32M",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "2d31af3e-15ea-4f91-96d8-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "FRANCE TRAVAIL",
+      "notes": "Compte officiel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.francetravail.gouv.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "V%yBIPf^6+3js_%%xhXj",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "8263fe78-7d1e-4d20-bb10-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "FRANCE VISA",
+      "notes": "Compte voyage",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://france-visas.gouv.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "w)*y=J4r^HPEt7=yIkwM",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "14897227-0a1c-4435-9ffd-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GENY",
+      "notes": "Compte pari",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.geny.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "GMK^v@Lu1mEf6L5Z+wZq",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:39:49.153Z",
+      "creationDate": "2026-03-20T13:39:49.153Z",
+      "id": "64db4b4e-e34b-4a3d-b294-b41300e12b8c",
+      "folderId": "799c07ff-9c8b-43bf-a6de-b41300e12b8d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GENY BET",
+      "notes": "Compte GENY BET",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "OdLzSLhiJ3ZqjkMB!$5L",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "2299c7bc-1e6e-42d3-ae68-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GENY BET",
+      "notes": "Compte pari",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.genybet.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "FBXi@SpQ2^_uFv1BT^l%",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2026-03-19T18:28:27.117Z",
+          "password": "RRTlLmcpkROHN9+u"
+        }
+      ],
+      "revisionDate": "2026-03-19T18:28:30.550Z",
+      "creationDate": "2026-03-19T15:32:32.213Z",
+      "id": "edc13b45-fcab-4c8b-917a-b41201002103",
+      "folderId": "a2529477-7d15-48e5-a786-b41201002106",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GitHub",
+      "notes": "Compte dev principal | Token API, SSH Key, 2FA backup code, Organisation / Projet",
+      "favorite": true,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://github.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "phil5911",
+        "password": "Helios196504",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "8671b649-e4a3-490a-8292-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GITLAB",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://gitlab.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "=9hBp5&QW@ZT52equ!)9",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-19T18:18:20.676Z",
+      "creationDate": "2026-03-19T15:32:32.213Z",
+      "id": "4f92c41c-c3ba-4a69-844a-b41201002103",
+      "folderId": "b869eff8-ed76-4884-845f-b41201002106",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Gmail",
+      "notes": "Compte personnel | TÃ©lÃ©phone rÃ©cupÃ©ration, Code secours 2FA, Questions sÃ©curitÃ©",
+      "favorite": true,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://mail.google.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "prenom.nom@gmail.com",
+        "password": "pG=Z+%L3nW%U-b#f",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:39:49.153Z",
+      "creationDate": "2026-03-20T13:39:49.153Z",
+      "id": "161e10fe-ab7d-423e-881b-b41300e12b8c",
+      "folderId": "799c07ff-9c8b-43bf-a6de-b41300e12b8d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GOOGLE",
+      "notes": "Compte GOOGLE",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://accounts.google.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "prenom.nom@gmail.com",
+        "password": "hfNF9N$lo#a5Oljq8dl2",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "9f3550fe-a42e-4431-8fd2-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "GOOGLE",
+      "notes": "Compte perso",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://accounts.google.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "prenom.nom@gmail.com",
+        "password": "0rsJ661Vgco&D0AprUMX",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "453a1262-6075-4fb8-a79b-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "HELLOBANK",
+      "notes": "Compte banque",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.hellobank.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "VO&x)mMm2ITyRjmykYjp",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "1ad74523-2137-4f64-9327-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "HEROKU",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://dashboard.heroku.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "qq-ahTlfNEDYoMl8SMg!",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "f2bf0e5c-fef7-44d6-83a8-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "HP SUPPORT",
+      "notes": "Compte support",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://support.hp.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "TiHi6Y$R&+v-j*Ixusp*",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "63b1c19a-867c-462f-9595-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "IMPOT.GOUV",
+      "notes": "Compte fiscal",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.impots.gouv.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "ygaXwORq$*-%x6CyWlYO",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "13aee36c-b0cc-4b10-a85b-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "INPI",
+      "notes": "Compte officiel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.inpi.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "kT+@p44$rgIhvUvYhsDs",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "94b63dcd-acbb-4e11-ab11-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "JENKINS",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://jenkins.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "G0CB)k7aOPDBUto%#NXl",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "8152f91c-d9da-4af2-be03-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "JUPYTER LAB",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://jupyter.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "Dy%fU@$w5=Dxe0Ca%lPV",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "b209f63d-47eb-468c-bcff-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "JUPYTER LAB WSL",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://wsl-jupyter.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "c+*8vQFs!$H@%)e2K7xv",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "b05fdae1-6f6f-4aac-bc75-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "KDRIVE-INFOMANIAK",
+      "notes": "Compte cloud",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.infomaniak.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "htS#j_C)r4i5aMxO3U=J",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "ea17115f-0a61-4c03-9037-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "LA POSTE MOBILE",
+      "notes": "Compte mobile",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.lapostemobile.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "4fk+jss#b^Fglqefya-X",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "e34cc976-c00e-4703-9d63-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "LINDEKIN",
+      "notes": "Compte rÃ©seau pro",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.linkedin.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "mwi$MK#Hj+eIllWqJw7J",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "774e7ca6-f606-4aca-8572-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "MAILFENCE",
+      "notes": "Compte email sÃ©curisÃ©",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://mailfence.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "c6AAhAN9ev=r^g7g&PAK",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "c64eeaa3-48e3-4d63-a732-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "MARIADB",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://mariadb.org"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "dP&+^+D9685!N9@U7Tum",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "6f039733-e1a7-4534-ad60-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "MATMUT",
+      "notes": "Compte assurance",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.matmut.fr"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "Vzb-@K5*+YyVI+29*WpT",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "d189e274-a493-4b51-8a8b-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "MDPH",
+      "notes": "Compte santÃ©",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://mdph.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "&g3^5lupWT&VcIIM0qw3",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "9e15d568-5e3e-4ef6-a5ec-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "METAMASK",
+      "notes": "Compte crypto",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://metamask.io"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "Eq3DLe74F^K$pL!-*5@Y",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "396c627e-58e0-4623-a165-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "MICROSOFT 1",
+      "notes": "Compte perso",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://login.microsoftonline.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "y+M#l1UG8)13oZ#)o)QM",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "3db4f45d-17b1-4638-a1a3-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "MICROSOFT 2",
+      "notes": "Compte pro",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://login.microsoftonline.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "okK=g$*^&cRn3#vz*@U&",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "5d128326-fa4d-42e8-9dc5-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "NEXUS",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://nexus.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "%0zik&sS$urCvzV8&!Vd",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "75a03c96-c12d-46f0-a1d0-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "OPENSSL",
+      "notes": "Compte sÃ©curitÃ©",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.openssl.org"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "kESh8#k3IOLF#BXhhxii",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "66693df0-c583-4045-a138-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "OUTLOOK",
+      "notes": "Compte email",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://outlook.live.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "o8VwfFW8)FyAQ5xm-3t2",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "338f492b-d6e0-41ad-b083-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "PASSWORD MANAGER",
+      "notes": "Compte coffre",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://passwordmanager.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "T6DxUiX#O4QcX4Px%FJ3",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "ad236171-e758-4394-9210-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "PDF ELEMENT",
+      "notes": "Compte logiciel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://pdf-element.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "nnc1wuVyW&GWbheDlkgU",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "331d9994-2be8-401b-b71f-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "POSTGRESSQL",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://postgresql.org"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "mMvC0raDYLlwSzJ=!Pbb",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "31ca1063-8273-4396-baf0-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "RED HAT",
+      "notes": "Compte dev ops",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.redhat.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "1ERMd)U8o&(FLH-Npxtj",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "6f15ea58-446c-415d-96f1-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "SHIFTS IO CLOUD",
+      "notes": "Compte cloud",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://shifts.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "F&HoXVnz$*)hR7xspiBM",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "d459196c-e0d3-4693-83a9-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "SNCF CONNECT",
+      "notes": "Compte voyage",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.sncf-connect.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "W&sCF(gerh!_ZjyKdk0u",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "9ecd6b58-41c9-40f1-89a2-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "SONARQUBE",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://sonarqube.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "HTiL^=GY(4LU7EbexWbH",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "7fded263-3d67-4596-b980-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "UBUNTU",
+      "notes": "Compte perso",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ubuntu.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "bPMl^7HFE@(W4N*VUH6_",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "3e0b061d-6a5a-460e-b172-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "UBUNTU WSL 2",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ubuntu.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "UUGr_l3EMF6Ue8*HMR_h",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "e1fd3888-07bd-4f30-9f8a-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "UMR",
+      "notes": "Compte recherche",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://umr.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "5a!LeScT8fseWcSNopPd",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.364Z",
+      "creationDate": "2026-03-20T13:55:58.364Z",
+      "id": "321181b8-4f43-4284-a9f3-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "VIRTUAL HOST",
+      "notes": "Compte serveur",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://virtualhost.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "NA_AouvV2Ds)q79QYn8=",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.365Z",
+      "creationDate": "2026-03-20T13:55:58.365Z",
+      "id": "314e2e1d-a4c2-4453-be1e-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "WSL",
+      "notes": "Compte dev",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://wsl.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "eB9uILd81!+Qvw701JJ9",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.365Z",
+      "creationDate": "2026-03-20T13:55:58.365Z",
+      "id": "3e0eb45e-579d-4951-8e93-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "YRIS",
+      "notes": "Compte officiel",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://yris.example.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "I@=FB-%D!=X1ZNTG^yc!",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-03-20T13:55:58.365Z",
+      "creationDate": "2026-03-20T13:55:58.365Z",
+      "id": "e64f76ce-078f-4fde-ae3c-b41300e59b57",
+      "folderId": "6dda6442-28ba-4f00-b456-b41300e59b58",
+      "type": 1,
+      "reprompt": 0,
+      "name": "YUBIKEY",
+      "notes": "Compte sÃ©curitÃ©",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.yubikey.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": null,
+        "password": "6xsXm(XjqYCOOBU9oKXA",
+        "totp": null
+      },
+      "collectionIds": null
+    }
+  ]
+}
