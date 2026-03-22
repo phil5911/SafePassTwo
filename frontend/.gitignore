@@ -1,3 +1,30 @@
-node_modules
+# Node
+node_modules/
+
+# Env
 .env
+
+# Database
 safepass.db
+
+# 🔐 Données sensibles
+data/
+backups/
+*.csv
+*.json
+
+# ⚠️ Bitwarden / scripts locaux
+scripts/*.log
+scripts/*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
